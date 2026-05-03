@@ -1,0 +1,28 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*~
+
+# Cache
+.cache/
+
+.env
+.env.*

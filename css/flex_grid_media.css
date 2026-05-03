@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.box {
+    height: 75px;
+    width: 75px;
+    border: 3px solid black;
+    margin: 5px;
+    border-radius: 5px;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+    flex-grow: 1;
+}
+
+#heading {
+    text-align: center;
+}
+
+#container {
+    height: 600px;
+    width: 600px;
+    padding: 10px;
+    margin: 20px;
+    border: 3px solid black;
+    background-color: lavender;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+
+}
+
+#box1 {
+    background-color: aqua;
+    order: 3;
+}
+
+#box2 {
+    background-color: darkslateblue;
+    flex-grow: 1;
+    order: 1;
+}
+
+#box3 {
+    background-color: coral;
+    /* order:2 */
+}
+
+#box4 {
+    background-color: brown;
+    order:1;
+    /* align-self: center; */
+    /* flex-shrink: 4; define the multiple of shrinking of item */
+}
